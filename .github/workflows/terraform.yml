@@ -24,8 +24,6 @@ jobs:
       matrix:
         directory:
           - two/1-account
-          - two/3-domain
-          - two/8-runway-target
     defaults:
       run:
         working-directory: ${{ matrix.directory }}
